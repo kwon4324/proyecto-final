@@ -1,0 +1,17 @@
+E:\c#\ParchisMexicano\bin\Debug\net8.0-windows\ParchisMexicano.exe
+E:\c#\ParchisMexicano\bin\Debug\net8.0-windows\ParchisMexicano.deps.json
+E:\c#\ParchisMexicano\bin\Debug\net8.0-windows\ParchisMexicano.runtimeconfig.json
+E:\c#\ParchisMexicano\bin\Debug\net8.0-windows\ParchisMexicano.dll
+E:\c#\ParchisMexicano\bin\Debug\net8.0-windows\ParchisMexicano.pdb
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.Parchís.resources
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.csproj.GenerateResource.cache
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.AssemblyInfoInputs.cache
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.AssemblyInfo.cs
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.csproj.CoreCompileInputs.cache
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.dll
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\refint\ParchisMexicano.dll
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.pdb
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.genruntimeconfig.cache
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ref\ParchisMexicano.dll
+E:\c#\ParchisMexicano\obj\Debug\net8.0-windows\ParchisMexicano.Properties.Resources.resources
